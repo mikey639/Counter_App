@@ -1,0 +1,49 @@
+body{
+    margin: 0px;
+    background-color: #14213d;
+    color: #e5e5e5;
+}
+.title{
+    text-align: center;
+    font-size: 100px;
+    letter-spacing: 10px;
+
+}
+
+.counter-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.button-wrap{
+    display: flex;
+    flex-direction: row;
+
+}
+.number{
+    font-size: 50px;
+}
+button{
+    width: 150px;
+    background-color: #edf2f4;
+    height: 10vh;
+    margin:20px;
+    border: solid 5px #000;
+    border-radius: 5px;
+    font-size: 25px; 
+}
+button:hover{
+    border: solid 5px #fca311;
+    background-color: #8d99ae;
+    color:#14213d;
+    transform: translateY(-10px);
+}
+/* font */
+.geist-pixel{
+  font-family: "Geist Pixel", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "ELSH" 0;
+}
+

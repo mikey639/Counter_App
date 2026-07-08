@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="counter.css">
+    <script src="counter.js" defer></script>
+
+    <!-- Font sources -->
+        <!-- Geist Pixel -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&display=swap" rel="stylesheet">
+        <!-- Geist Pixel -->
+    <title>Counter App</title>
+</head>
+<body>
+    <h1 class="title geist-pixel" id="heading-title"> </h1>
+    <div class="counter-box">
+        <p class="number geist-pixel"  id="Counter-El">0</p>
+        <div class="button-wrap">
+            <button class="plus-button geist-pixel" id="increment" onclick="increment()">Increment</button>
+            <button class="minus-button geist-pixel" id="decrement" onclick="decrement()">decrement</button>
+            <button class="save-button geist-pixel" id="save" onclick="save()">Save</button>
+        </div>
+        <p class="record" id="record">Previous save: </p>
+    </div>
+</body>
+</html>
