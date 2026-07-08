@@ -38,6 +38,15 @@ button:hover{
     color:#14213d;
     transform: translateY(-10px);
 }
+.reset{
+    width: 100px;
+    height: 50px;
+}
+.record-wrap{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
 /* font */
 .geist-pixel{
   font-family: "Geist Pixel", sans-serif;

@@ -36,3 +36,7 @@ function save() {
     count = 0;
     conuntEl.textContent = count;
 }
+
+function reset() {
+    record.innerText = " Previous save: ";
+}   
